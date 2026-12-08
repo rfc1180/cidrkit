@@ -1,0 +1,4 @@
+cidrkit
+dist/
+*.test
+coverage.out
